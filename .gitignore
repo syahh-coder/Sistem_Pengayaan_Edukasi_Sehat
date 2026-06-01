@@ -1,0 +1,12 @@
+@"
+.env
+**/.env
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+*.zip
+.DS_Store
+"@ | Set-Content -Encoding utf8 ".gitignore"
